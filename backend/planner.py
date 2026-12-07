@@ -141,7 +141,9 @@ def confidence(candidate):
         return CONFIDENCE_RESTAURANT
     if candidate["situation"] == "cook":
         return CONFIDENCE_COOK
-    return candidate["completeness"] if candidate["completeness"] is not None else CONFIDENCE_UNKNOWN
+    if candidate["completeness"] is None:
+        return CONFIDENCE_UNKNOWN
+    return min(candidate["completeness"], 1.0) # Open Food Facts sometimes goes slightly over 1
 
 # how much of the ingredient they already have
 def pantry_match(candidate, pantry):
