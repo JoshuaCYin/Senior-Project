@@ -21,6 +21,12 @@
 - Let users choose if refined oils count: for now peanut oil always counts as peanut.
 - Let users avoid a specific ingredient: for things that aren't one of the main allergens, like coconut, mustard or cilantro. The app would check product tags directly against the tag table.
 
-## Plan prototype (Sprint 5)
+## Mobile first
 
-- Build the plan prototype: follow docs/tutorial-prototype.md (data, safe candidate queries, scoring, plan, tests).
+- Design screens at phone width first: one column, big tap targets, and the allergen warning at the top. Tailwind's plain classes are for phones, and md: and lg: are for bigger screens.
+- Let a phone reach the dev servers: run Vite with --host, have FastAPI listen on the local network, set up CORS, and keep the API address in an env variable.
+- Make it installable: add vite-plugin-pwa with a manifest and icons, and give index.html a real title. Testing the install on a phone needs HTTPS (for example @vitejs/plugin-basic-ssl), but the rest of the app works without it.
+- Keep API responses small: only send what each screen needs, since phone signal in stores can be bad.
+
+## Miscellaneous
+Brainstorm a theme (both for the style and the "marketing"/brand).
