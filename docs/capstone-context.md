@@ -47,7 +47,3 @@ To have ready: a basic design prototype or style guide, more basic recipe and re
 
 - The app is now mobile first and will be an installable website (a PWA), decided 2026-11-24. The reports talked about maybe using React Native later.
 - The prototype has an API now (backend/main.py, started 2026-12-07). The Sprint 5 report describes a terminal script only.
-
-## Original files
-
-The reports, diagrams, tech stack table, naming notes, and presentation script are in Downloads/CIS 482/Archive on the project owner's laptop. The documents the specs were copied from are in Downloads/2026 Fall Semester/CIS 482.
