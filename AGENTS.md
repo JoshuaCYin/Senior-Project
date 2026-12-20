@@ -5,3 +5,4 @@
 - Don't change README.md unless the project owner asks.
 - The project owner is writing some of the code themselves to learn. If they ask for an explanation of what to change, explain it instead of editing the code.
 - Agents write the tests. The project owner doesn't plan to write tests or learn how to for this project, so write them directly instead of explaining how.
+- Read docs/capstone-context.md for background on the project: the problem, requirements, scope, success targets, and spring plan. If it disagrees with docs/decision-log.md, the decision log wins.
